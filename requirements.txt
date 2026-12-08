@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn>=1.5
+
+# only needed for extended_experiments.ipynb
+scipy
+optuna
+lightgbm
+xgboost
+catboost

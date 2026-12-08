@@ -1,0 +1,15 @@
+# competition data (not redistributed)
+data/*.csv
+submissions/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

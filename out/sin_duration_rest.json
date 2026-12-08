@@ -1,0 +1,106 @@
+[
+ {
+  "modelo": "KNN",
+  "version": "con",
+  "mf1": 0.7729,
+  "mf1_sd": 0.0094,
+  "umbral": 0.31,
+  "auc": 0.9328,
+  "logloss": 0.2025,
+  "seg": 5.5,
+  "params": "K01: k=51, distance, p=2"
+ },
+ {
+  "modelo": "KNN",
+  "version": "sin",
+  "mf1": 0.7141,
+  "mf1_sd": 0.0079,
+  "umbral": 0.26,
+  "auc": 0.7909,
+  "logloss": 0.3079,
+  "seg": 5.5,
+  "params": "k=51, distance, p=2"
+ },
+ {
+  "modelo": "SVM RBF",
+  "version": "con",
+  "mf1": 0.7889,
+  "mf1_sd": 0.0076,
+  "umbral": 0.18,
+  "auc": 0.9405,
+  "logloss": 0.2114,
+  "seg": 48.8,
+  "params": "S01: C=1, gamma=0,01, 10k/fold"
+ },
+ {
+  "modelo": "SVM RBF",
+  "version": "sin",
+  "mf1": 0.7064,
+  "mf1_sd": 0.0082,
+  "umbral": 0.095,
+  "auc": 0.6994,
+  "logloss": 0.3048,
+  "seg": 86.8,
+  "params": "C=10, gamma=0,01, 10k/fold"
+ },
+ {
+  "modelo": "GBC por defecto",
+  "version": "con",
+  "mf1": 0.8038,
+  "mf1_sd": 0.0057,
+  "umbral": 0.335,
+  "auc": 0.9505,
+  "logloss": 0.1723,
+  "seg": 29.4,
+  "params": "por defecto (lr 0,1, prof. 3, 100 árboles)"
+ },
+ {
+  "modelo": "GBC por defecto",
+  "version": "sin",
+  "mf1": 0.7171,
+  "mf1_sd": 0.0074,
+  "umbral": 0.315,
+  "auc": 0.8076,
+  "logloss": 0.2679,
+  "seg": 24.4,
+  "params": "por defecto (lr 0,1, prof. 3, 100 árboles)"
+ },
+ {
+  "modelo": "GBC lr 0,1 prof. 4 (envío 1 / envío 6)",
+  "version": "con",
+  "mf1": 0.8054,
+  "mf1_sd": 0.0059,
+  "umbral": 0.355,
+  "auc": 0.9512,
+  "logloss": 0.171,
+  "seg": 72.8,
+  "params": "200 árboles"
+ },
+ {
+  "modelo": "GBC lr 0,1 prof. 4 (envío 1 / envío 6)",
+  "version": "sin",
+  "mf1": 0.718,
+  "mf1_sd": 0.0083,
+  "umbral": 0.255,
+  "auc": 0.8075,
+  "logloss": 0.2678,
+  "seg": 20.5,
+  "params": "60 árboles"
+ },
+ {
+  "staged": {
+   "con": {
+    "n_logloss_min": 136,
+    "ll_min": 0.1704,
+    "ll_60": 0.172,
+    "ll_200": 0.171
+   },
+   "sin": {
+    "n_logloss_min": 60,
+    "ll_min": 0.2678,
+    "ll_60": 0.2678,
+    "ll_200": 0.2689
+   }
+  }
+ }
+]

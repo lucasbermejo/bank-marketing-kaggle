@@ -1,0 +1,24 @@
+[
+ {
+  "modelo": "Árbol podado",
+  "version": "con",
+  "mf1": 0.7976,
+  "mf1_sd": 0.0076,
+  "umbral": 0.855,
+  "auc": 0.9243,
+  "logloss": 0.334,
+  "seg": 1.6,
+  "params": "T01: ccp_alpha=1,414e-4, hoja>=20, balanced"
+ },
+ {
+  "modelo": "Árbol podado",
+  "version": "sin",
+  "mf1": 0.7141,
+  "mf1_sd": 0.0082,
+  "umbral": 0.765,
+  "auc": 0.7803,
+  "logloss": 0.5494,
+  "seg": 1.3,
+  "params": "ccp_alpha=1.191e-04, hoja>=50, class_weight=balanced"
+ }
+]
